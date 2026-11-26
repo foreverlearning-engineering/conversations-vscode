@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.1.0
+
+The first release.
+
+- Registers the Conversations MCP server (`@foreverlearning/conversations-mcp` 0.1.0, docs of November 26, 2026) with VS Code, bundled in the extension and run with VS Code's own runtime.
+- **Conversations: Set API key** and **Conversations: Remove API key** keep your server key in VS Code's secret storage and hand it to the running server, with no restart. **Conversations: Set assignment id** keeps your assignment id in your user settings.
+- **Conversations: Open Build with Conversations** and **Conversations: Copy the first-room prompt**.
+- Settings for the API host and your Conversations assignment.
