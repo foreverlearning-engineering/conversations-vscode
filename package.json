@@ -2,7 +2,7 @@
   "name": "conversations-api",
   "displayName": "Conversations API",
   "description": "Put conversation practice in your app with the Conversations API. Your coding assistant gets the guide, the contract and the verified kits, plus a test turn with your own key.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "foreverlearning",
   "license": "MIT",
   "type": "module",
@@ -133,7 +133,7 @@
     "inspect": "node scripts/inspect-vsix.mjs"
   },
   "devDependencies": {
-    "@foreverlearning/conversations-mcp": "0.1.0",
+    "@foreverlearning/conversations-mcp": "0.1.1",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "@types/node": "22.15.21",
