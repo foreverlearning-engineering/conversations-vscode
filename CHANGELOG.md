@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4
+
+- A new description. The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.4, the same docs (November 29, 2026) and code as 0.1.3 with its new package description.
+
 ## 0.1.3
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.3, with docs re-read from the developer site on November 29, 2026 (unchanged in content).
