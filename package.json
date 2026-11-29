@@ -2,7 +2,7 @@
   "name": "conversations-api",
   "displayName": "Conversations API",
   "description": "Build conversation practice into your app: up to five characters and a Coach in every turn. Your coding assistant reads the Conversations docs and verified starter kits as it builds, and you can try a live turn with your own key.",
-  "version": "0.1.7",
+  "version": "0.1.8",
   "publisher": "foreverlearning",
   "license": "MIT",
   "type": "module",
@@ -133,7 +133,7 @@
     "inspect": "node scripts/inspect-vsix.mjs"
   },
   "devDependencies": {
-    "@foreverlearning/conversations-mcp": "0.1.7",
+    "@foreverlearning/conversations-mcp": "0.1.8",
     "@modelcontextprotocol/client": "2.4.0",
     "@modelcontextprotocol/server": "2.4.0",
     "@types/node": "22.15.21",
