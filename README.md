@@ -16,10 +16,11 @@ Nothing else to install: no Node.js, no npm, no configuration file. The extensio
 
 | Tool | Needs your key | What it does |
 | --- | --- | --- |
-| `conversations_kits`, `conversations_kit` | no | The Build with Conversations kits: each kit's prompt word for word, what the finished app should show, and its finished checkpoint folder. |
+| `conversations_kit` | no | The Build with Conversations kits: with no kit, every kit; with a kit id, that kit's prompt word for word, what the finished app should show, and its finished checkpoint folder. |
 | `conversations_guide` | no | The Conversations integration guide, whole or by topic, and its runnable examples. |
 | `conversations_contract` | no | The OpenAPI contract: every operation a Conversations integration uses, or one operation with its schemas filled in. |
-| `conversations_starter_file` | no | One file of a kit's checkpoint folder in `conversations-room-starter` (MIT). |
+| `conversations_starter_file` | no | The files of a kit's checkpoint folder in `conversations-room-starter` (MIT): with only `kit`, the folder's file list and the starter commit; with `path`, one file. |
+| `conversations_search` | no | Plain-words search across the guide, the other pages, the contract, the examples, the kits and their checkpoint files. Each match names the call that reads it. |
 | `conversations_test_turn` | yes | One real test turn, the room's opening or one message, with the cost stated first and your agreement required. |
 | `conversations_lookup_request` | yes | Looks up a turn by its request id. Free. |
 

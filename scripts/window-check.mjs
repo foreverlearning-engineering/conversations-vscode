@@ -6,7 +6,7 @@
 // It starts VS Code with a fresh, isolated profile (its own user data and extensions folders in
 // the temp folder), this repository as the extension under development, and
 // test/window/extension-test.cjs as the test. That test starts the Conversations server through
-// VS Code's own MCP client and invokes conversations_kits and a no-confirm conversations_test_turn.
+// VS Code's own MCP client and invokes conversations_kit (no kit) and a no-confirm conversations_test_turn.
 // VS Code closes itself. Then this script reads the profile's storage to show what VS Code cached
 // for the server: the handoff address and token, and no key.
 //

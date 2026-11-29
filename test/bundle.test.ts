@@ -69,7 +69,7 @@ test('the shipped extension activates, registers its provider and serves the Con
   try {
     const tools = (await client.listTools()).tools.map((t) => t.name);
     assert.ok(tools.includes('conversations_kit') && tools.includes('conversations_test_turn'));
-    const kits = await client.callTool({ name: 'conversations_kits', arguments: {} }) as { content: { text: string }[] };
+    const kits = await client.callTool({ name: 'conversations_kit', arguments: {} }) as { content: { text: string }[] };
     assert.match(kits.content[0].text, /01-first-room/);
     assert.match(stderr, /settings from VS Code, no key: docs only/);
 

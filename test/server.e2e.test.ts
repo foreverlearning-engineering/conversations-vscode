@@ -23,7 +23,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const runtime = process.env.CONVERSATIONS_TEST_RUNTIME || process.execPath;
 const extensionPath = process.env.CONVERSATIONS_TEST_EXTENSION_PATH || root;
 const snapshot = JSON.parse(readFileSync(join(extensionPath, 'dist', 'snapshot', 'conversations-docs.json'), 'utf8')) as SnapshotKits;
-const TOOLS = ['conversations_contract', 'conversations_guide', 'conversations_kit', 'conversations_kits', 'conversations_lookup_request', 'conversations_starter_file', 'conversations_test_turn'];
+const TOOLS = ['conversations_contract', 'conversations_guide', 'conversations_kit', 'conversations_lookup_request', 'conversations_search', 'conversations_starter_file', 'conversations_test_turn'];
 
 let mock: Mock;
 let handoff: Handoff;
@@ -161,7 +161,7 @@ test('a server with the wrong token gets nothing, and still serves the docs', as
   const unreachable = (await s.call('conversations_test_turn', { opening: true, confirm: true, allow_live: true })).text;
   assert.match(unreachable, /^No test turn can be sent/);
   assert.match(unreachable, /could not reach VS Code .* restart the Conversations API server/s);
-  assert.match((await s.call('conversations_kits')).text, /01-first-room/);
+  assert.match((await s.call('conversations_kit')).text, /01-first-room/);
   assert.equal(mock.requests.length, 0);
   await s.close();
 });
@@ -172,7 +172,7 @@ test('a server started from a stale cached definition (no handoff listening) sti
   await gone.close();
   const s = await start({ launch });
   await s.logged(/could not be reached/);
-  assert.match((await s.call('conversations_kits')).text, /01-first-room/);
+  assert.match((await s.call('conversations_kit')).text, /01-first-room/);
   assert.match((await s.call('conversations_test_turn', { opening: true, confirm: true, allow_live: true })).text, /No test turn can be sent.*restart the Conversations API server/s);
   await s.close();
 });

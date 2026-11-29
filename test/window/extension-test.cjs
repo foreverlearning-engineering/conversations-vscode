@@ -27,7 +27,7 @@ exports.run = async function run() {
 
     // VS Code adds a provider's servers to its list on a 500 ms timer (McpService.updateCollectedServers),
     // so a start right after activation can find no server yet. Start again until the tools appear.
-    const ourTools = () => vscode.lm.tools.filter((t) => /conversations_(kits|kit|guide|contract|starter_file|test_turn|lookup_request)$/.test(t.name));
+    const ourTools = () => vscode.lm.tools.filter((t) => /conversations_(kit|guide|contract|starter_file|search|test_turn|lookup_request)$/.test(t.name));
     let tools = [];
     const startedAt = Date.now();
     for (let attempt = 1; attempt <= 40 && tools.length < 7; attempt++) {
@@ -41,9 +41,9 @@ exports.run = async function run() {
           + vscode.lm.tools.map((t) => t.name).filter((n) => /mcp|conversations/i.test(n)).slice(0, 20).join(', '));
     if (tools.length < 7) throw new Error('the Conversations tools never appeared');
 
-    const kits = tools.find((t) => t.name.endsWith('conversations_kits'));
+    const kits = tools.find((t) => t.name.endsWith('conversations_kit'));
     const kitsText = textOf(await vscode.lm.invokeTool(kits.name, { input: {}, toolInvocationToken: undefined }));
-    step('conversations_kits answers through VS Code', /01-first-room/.test(kitsText), kitsText.slice(0, 300));
+    step('conversations_kit with no kit answers through VS Code', /01-first-room/.test(kitsText), kitsText.slice(0, 300));
 
     // Without confirm, conversations_test_turn sends no turn: with no key it says so; with a key it
     // returns the cost preview and makes no request at all.
