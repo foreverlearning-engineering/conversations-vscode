@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.5: your assistant can now read the developer site's pricing page (both APIs) and integration security page, with `conversations_guide` and `page: "pricing"` or `page: "security"`.
+
 ## 0.1.4
 
 - A new description. The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.4, the same docs (November 29, 2026) and code as 0.1.3 with its new package description.

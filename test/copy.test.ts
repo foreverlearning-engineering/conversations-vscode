@@ -58,7 +58,7 @@ test('the manifest is what the Marketplace needs', () => {
   assert.ok(manifest.keywords.length <= 30);
   assert.deepEqual(manifest.dependencies ?? {}, {}, 'everything is bundled');
   for (const c of manifest.contributes.commands) assert.equal(c.category, 'Conversations');
-  assert.equal(manifest.devDependencies['@foreverlearning/conversations-mcp'], '0.1.4', 'the published server');
+  assert.equal(manifest.devDependencies['@foreverlearning/conversations-mcp'], '0.1.5', 'the published server');
 });
 
 test('the icon is a 256 by 256 PNG', () => {
