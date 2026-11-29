@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.6, with docs of November 29, 2026: the shared lifecycle contract as the developer site now publishes it.
+
 ## 0.1.5
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.5: your assistant can now read the developer site's pricing page (both APIs) and integration security page, with `conversations_guide` and `page: "pricing"` or `page: "security"`.
