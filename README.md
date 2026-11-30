@@ -2,6 +2,8 @@
 
 **Conversation practice inside your product.**
 
+Realistic conversation practice for your app, running on our Cognitive Operating System. Characters hold their own positions and feelings, with a Coach, three levels of feedback and safety on every turn.
+
 The Conversations API runs a practice room: one to five characters who answer in character and to the whole conversation, a Coach whose note arrives with every turn in its own channel, a safety status on every turn, and a debrief and Insights after. This extension puts it in VS Code chat. Ask your coding assistant to "add a practice room to this app", and it reads the Conversations API's own guide and contract, follows a Build with Conversations kit whose prompt we verify before we publish it, and sends a test turn with your key to show you the reply exactly as written.
 
 ## Install
