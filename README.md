@@ -43,7 +43,7 @@ The app your assistant builds reads its own key from `FOREVERLEARNING_API_KEY` a
 
 ## Test turns: what they cost
 
-- **Test assignment:** each test turn uses one of your workspace's fifty free text attempts and no money. The attempts last for the life of the workspace and are shared by all its keys. A turn that fails after it is sent also uses one.
+- **Test assignment:** each test turn uses one of your workspace's 100 free text attempts and no money. The attempts last for the life of the workspace and are shared by all its keys. A turn that fails after it is sent also uses one.
 - **Live assignment:** 3¢ per text turn from your workspace balance. On a production host the server cannot tell which kind your key's assignment is, so your assistant asks you first and sends only when you say so.
 - **Staging:** a staging key spends staging credit, never real money.
 - **Before every turn**, your assistant shows you the cost and asks. VS Code also asks you to confirm in a dialog.

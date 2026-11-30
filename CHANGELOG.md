@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.13, with docs re-read from the developer site on November 30, 2026: 100 free text attempts in every workspace, in the guide, the examples, the pricing page and the changelog, and in the test turn's cost lines. `conversations_search`, `conversations_guide` and `conversations_starter_file` say when to use each: search when you don't know where something lives, the guide for the runnable examples, the starter file tool for a kit's finished checkpoint files. The README says 100 free text attempts.
+
 ## 0.1.10
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.10. `conversations_kit` now lists every kit when called with no kit and reads one with a kit id (`conversations_kits` is gone). New `conversations_search` finds guide sections, pages, contract operations and schemas, examples, kits and checkpoint files by plain words, each with the call that reads it. `conversations_starter_file` lists a kit's checkpoint folder when given only the kit. The docs, re-read from the developer site on November 29, 2026, now carry the changelog.

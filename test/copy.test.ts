@@ -42,7 +42,7 @@ test('the price as the public copy says it', () => {
     assert.ok(!/5¢|five cents|three cents/i.test(text), name);
   }
   assert.match(texts['README.md'], /3¢ per text turn/);
-  assert.match(texts['README.md'], /fifty free text attempts/);
+  assert.match(texts['README.md'], /100 free text attempts/);
 });
 
 test('the manifest is what the Marketplace needs', () => {
@@ -58,7 +58,7 @@ test('the manifest is what the Marketplace needs', () => {
   assert.ok(manifest.keywords.length <= 30);
   assert.deepEqual(manifest.dependencies ?? {}, {}, 'everything is bundled');
   for (const c of manifest.contributes.commands) assert.equal(c.category, 'Conversations');
-  assert.equal(manifest.devDependencies['@foreverlearning/conversations-mcp'], '0.1.10', 'the published server');
+  assert.equal(manifest.devDependencies['@foreverlearning/conversations-mcp'], '0.1.13', 'the published server');
 });
 
 test('the icon is a 256 by 256 PNG', () => {
