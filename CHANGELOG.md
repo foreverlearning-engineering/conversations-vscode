@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.17, with docs re-read from the developer site on December 1, 2026. The guide gains "Safety and a path to a person": a "Flag this reply" or "Talk to a person" control beside every reply, what to do at each safety level, what to give the person who reviews, and the optional safety webhook for Conversations turns. `conversations_search` now ranks the newest changelog entry on a subject above the older ones it updates, so "free text attempts" answers the 100 free attempts entry first.
+
 ## 0.1.13
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.13, with docs re-read from the developer site on November 30, 2026: 100 free text attempts in every workspace, in the guide, the examples, the pricing page and the changelog, and in the test turn's cost lines. `conversations_search`, `conversations_guide` and `conversations_starter_file` say when to use each: search when you don't know where something lives, the guide for the runnable examples, the starter file tool for a kit's finished checkpoint files. The README says 100 free text attempts.
