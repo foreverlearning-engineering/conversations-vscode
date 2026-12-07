@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.19
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.19, with docs re-read from the developer site on December 7, 2026, after the Safety API and Memory API release. The guide gains "The workspace profile", and "Safety and a path to a person" now says your product owns the human handoff and any human review, so `conversations_search` answers "human review" with that section first. The contract files are the current ones.
+
 ## 0.1.18
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.18, released alongside the Learn server. Its docs, re-read from the developer site on December 5, 2026, are unchanged since 0.1.17.
