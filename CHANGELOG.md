@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.20
+
+- The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.20, with docs re-read from the developer site on December 8, 2026. The security page says each workspace stores its content at rest in one region, the United States or Canada, chosen when you create the workspace, and the shared runtime contract files are the current ones.
+
 ## 0.1.19
 
 - The bundled Conversations MCP server is `@foreverlearning/conversations-mcp` 0.1.19, with docs re-read from the developer site on December 7, 2026, after the Safety API and Memory API release. The guide gains "The workspace profile", and "Safety and a path to a person" now says your product owns the human handoff and any human review, so `conversations_search` answers "human review" with that section first. The contract files are the current ones.
